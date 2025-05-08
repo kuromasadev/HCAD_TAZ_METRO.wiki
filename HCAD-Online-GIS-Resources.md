@@ -15,3 +15,7 @@ This application offers a map-based view of parcel information that enables supp
 * Not built to handle a "*" request, as even the web application only loads parcels within the view as the params 
 * Maximum viable request limit at a time is 500, and there does seems to be a connection timeout. 
 * Records do not have a "last edited by" and seem to summarize real property data
+
+# About the Real Property Data 
+* GIS Available separately from the text data
+* Real Property Data available for download in bulk based on appraisal years
