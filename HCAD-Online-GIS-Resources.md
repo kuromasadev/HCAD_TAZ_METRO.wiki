@@ -19,3 +19,18 @@ This application offers a map-based view of parcel information that enables supp
 # About the Real Property Data 
 * GIS Available separately from the text data
 * Real Property Data available for download in bulk based on appraisal years
+
+# About State-managed Assets
+
+![image](https://github.com/user-attachments/assets/b45cc58e-0984-4920-9bfb-76a4f0ce898d)
+* Bridges download from TxDOT ESRI GIS Hub, selecting nearby counties, and then performing geospatial filter within METRO Service Area
+* Simplified the level of information extracted from the original set, useful data such as current ADT and future ADT, as well as width of sidewalk if present on bridge
+
+![image](https://github.com/user-attachments/assets/e0ec574d-56a8-4f79-b879-b543fa5219d2)
+* Rail Road Crossings from FRA, but downloaded via csv, then located and geospatially filtered
+
+# About METRO Assets 
+* HGAC maintains in the GIS HUB somewhat recently set of points for Transit Centers, Park and Rides and LRT Stations.
+* Not including bus stops in this analysis as local service is highly focused on urban centers in the City of Houston
+* Further weight might be assigned if considering the "typical" amount of route connections from any particular parcel, leading towards trip linking theories as it relates to the typical "snapshot"
+
