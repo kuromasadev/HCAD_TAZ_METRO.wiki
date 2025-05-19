@@ -38,13 +38,71 @@ Confidence Level | ±5% MOE Sample Size | Covered by 1,000-record Sample?
 98% | ~543 | Yes
 99% | ~666 | Yes
 
-## Metrics to Tract across Samplings
+## Metrics to track across Samplings
 
 **Validation of stability**: Assessing how consistent the distributions or statistics are across batches, ultimately holding the confidence of the statement:
 
 _"This is the typical snapshot of METRO Service for Harris County"_
 
 **Averaging to reduce variance**: Reducing the effect of outliers or random variation in any single sample. This takes into consideration the large amount of parcels set as easements, non taxable and non-transit trip generating land.
+
+## Collection Validation
+
+### Randomized Samples
+
+Independent Randomized Samples, initially set at 5, collected 500 at a time, filtering out records without geometry and skipping repeating. Each record is given a hex code, and the sample set is given an ID to prepare summaries.
+
+Example: 
+
+Collected 394 valid records (attempt 1)
+Collected 807 valid records (attempt 2)
+Collected 1210 valid records (attempt 3)
+
+Collected 403 valid records (attempt 1)
+Collected 802 valid records (attempt 2)
+Collected 1220 valid records (attempt 3)
+
+Collected 403 valid records (attempt 1)
+Collected 806 valid records (attempt 2)
+Collected 1217 valid records (attempt 3)
+
+Collected 422 valid records (attempt 1)
+Collected 829 valid records (attempt 2)
+Collected 1242 valid records (attempt 3)
+
+Collected 408 valid records (attempt 1)
+Collected 804 valid records (attempt 2)
+Collected 1198 valid records (attempt 3)
+
+### Differences between Appraisal District Data 
+
+Notable Observations from test 5-set samples
+
+### GIS and Real Property Datasets 
+
+Currency Conversion Summary, due to mismatch:
+
+appr_val: 12174 rows processed | 610 nulls filled | original type was float64
+
+tot_appr_val: 12174 rows processed | 8 nulls filled | original type was object
+
+mkt_val: 12174 rows processed | 610 nulls filled | original type was float64
+
+tot_mkt_val: 12174 rows processed | 8 nulls filled | original type was object
+
+### Column Mismatches 
+
+Column Mismatches Found:
+
+HCAD_NUM vs acct_clean: 8 records do not match (0.07% of total)
+
+state_class_y vs state_class_x: 1162 records do not match (9.54% of total)
+
+appr_val vs tot_appr_val: 14 records do not match (0.11% of total)
+
+mkt_val vs tot_mkt_val: 14 records do not match (0.11% of total)
+
+
 
 
 
